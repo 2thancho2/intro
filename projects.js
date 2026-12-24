@@ -540,24 +540,24 @@ const PROJECTS = [
 
     { type: "title", text: "Music you can see." },
     { type: "text", html: `<strong>33RPM</strong>은 음악을 재생하면 소리를 실시간으로 분석하고, 그 결과를 박자와 리듬에 맞춰 움직이는 모션그래픽으로 표현하는 웹 기반 음악 플레이어입니다.<br><br>음악을 듣는 것을 넘어, 소리의 흐름을 다양한 시각적 장면으로 경험할 수 있도록 제작하고 있습니다.` },
-    { type: "imageFull", src: "images/33rpm/main.png" },
+    { type: "imageFull", src: "imagses/33rpm/main.png" },
 
     { type: "marquee", text: "LISTEN — FEEL — WATCH — REPEAT —" },
 
     { type: "title", text: "Sound becomes motion." },
     { type: "text", html: `재생되는 음악의 소리를 브라우저에서 분석해 시각적인 움직임으로 변환합니다.<br><br>음악의 리듬에 반응하는 다양한 모션그래픽 장면을 제공하며, 장면을 직접 선택하거나 자동 전환 기능을 이용할 수도 있습니다.` },
-    { type: "imageFull", src: "images/33rpm/visualizer.png" },
+    { type: "imageFull", src: "imagses/33rpm/visualizer.png" },
 
     { type: "number", value: "∞", label: "WAYS TO SEE THE SOUND" },
 
     { type: "title", text: "More than a music player." },
     { type: "columns", left: `<strong>01 — ANIMATED LYRICS</strong><br><br>음악에 맞춰 움직이는 애니메이션 가사와 가사 표시 기능`, right: `<strong>02 — VOXEL SCENES</strong><br><br>음악의 리듬에 반응하는 복셀 스타일의 시각적 장면` },
-    { type: "imageFull", src: "images/33rpm/lyrics.png" },
-    { type: "imageFull", src: "images/33rpm/voxel.png" },
+    { type: "imageFull", src: "imagses/33rpm/lyrics.png" },
+    { type: "imageFull", src: "imagses/33rpm/voxel.png" },
 
     { type: "columns", left: `<strong>03 — LP PLAYER</strong><br><br>실제 LP 플레이어를 연상시키는 회전형 레코드 그래픽`, right: `<strong>04 — YOUTUBE VIDEO</strong><br><br>YouTube 플레이어와 연동하는 가사 영상 모드` },
-    { type: "imageFull", src: "images/33rpm/lp-player.png" },
-    { type: "imageFull", src: "images/33rpm/youtube-mode.png" },
+    { type: "imageFull", src: "imagses/33rpm/lp-player.png" },
+    { type: "imageFull", src: "imagses/33rpm/youtube-mode.png" },
 
     { type: "title", text: "Your music, your atmosphere." },
     { type: "text", html: `재생 목록을 관리하고 원하는 음악을 이어서 감상할 수 있습니다.<br><br>앨범 커버에서 추출한 색상을 활용해 플레이어의 분위기를 바꾸거나, 직접 색상을 조정해 나만의 화면을 만들 수도 있습니다.` },
