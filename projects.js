@@ -532,28 +532,45 @@ const PROJECTS = [
   ]
 },
 
-  {
-  id: "33rpm", title: "33RPM", subtitle: "Feel the sound. See the rhythm.", year: "Since 2026.06.28", icon: "fa-solid fa-record-vinyl", color: "#e2362b", link: "https://2thancho2.github.io/lyricsss/",
+{
+  id: "33rpm", title: "33RPM", subtitle: "Feel the sound. See the rhythm.", year: "2026", icon: "fa-solid fa-record-vinyl", color: "#e2362b", link: "https://2thancho2.github.io/lyricsss/",
   content: [
     { type: "big", text: "FEEL THE SOUND.<br>SEE THE RHYTHM." },
     { type: "stats", items: [{ label: "TYPE", value: "MUSIC<br>VISUALIZER" }, { label: "ANALYSIS", value: "REAL-TIME<br>AUDIO" }, { label: "PLATFORM", value: "WEB" }, { label: "STATUS", value: "IN<br>DEVELOPMENT" }] },
+
     { type: "title", text: "Music you can see." },
     { type: "text", html: `<strong>33RPM</strong>은 음악을 재생하면 소리를 실시간으로 분석하고, 그 결과를 박자와 리듬에 맞춰 움직이는 모션그래픽으로 표현하는 웹 기반 음악 플레이어입니다.<br><br>음악을 듣는 것을 넘어, 소리의 흐름을 다양한 시각적 장면으로 경험할 수 있도록 제작하고 있습니다.` },
+    { type: "imageFull", src: "images/33rpm/main.png" },
+
     { type: "marquee", text: "LISTEN — FEEL — WATCH — REPEAT —" },
+
     { type: "title", text: "Sound becomes motion." },
-    { type: "text", html: `재생되는 음악의 소리를 브라우저에서 분석해 시각적인 움직임으로 변환합니다.<br><br>음악의 리듬에 반응하는 다양한 모션그래픽 장면을 제공하며, 장면을 직접 선택하거나 자동 전환 기능을 이용할 수도 있습니다.<br><br>복셀 스타일의 장면부터 LP 플레이어를 연상시키는 회전 그래픽까지, 음악에 어울리는 여러 가지 비주얼을 경험할 수 있습니다.` },
+    { type: "text", html: `재생되는 음악의 소리를 브라우저에서 분석해 시각적인 움직임으로 변환합니다.<br><br>음악의 리듬에 반응하는 다양한 모션그래픽 장면을 제공하며, 장면을 직접 선택하거나 자동 전환 기능을 이용할 수도 있습니다.` },
+    { type: "imageFull", src: "images/33rpm/visualizer.png" },
+
     { type: "number", value: "∞", label: "WAYS TO SEE THE SOUND" },
+
     { type: "title", text: "More than a music player." },
     { type: "columns", left: `<strong>01 — ANIMATED LYRICS</strong><br><br>음악에 맞춰 움직이는 애니메이션 가사와 가사 표시 기능`, right: `<strong>02 — VOXEL SCENES</strong><br><br>음악의 리듬에 반응하는 복셀 스타일의 시각적 장면` },
+    { type: "imageFull", src: "images/33rpm/lyrics.png" },
+    { type: "imageFull", src: "images/33rpm/voxel.png" },
+
     { type: "columns", left: `<strong>03 — LP PLAYER</strong><br><br>실제 LP 플레이어를 연상시키는 회전형 레코드 그래픽`, right: `<strong>04 — YOUTUBE VIDEO</strong><br><br>YouTube 플레이어와 연동하는 가사 영상 모드` },
+    { type: "imageFull", src: "images/33rpm/lp-player.png" },
+    { type: "imageFull", src: "images/33rpm/youtube-mode.png" },
+
     { type: "title", text: "Your music, your atmosphere." },
     { type: "text", html: `재생 목록을 관리하고 원하는 음악을 이어서 감상할 수 있습니다.<br><br>앨범 커버에서 추출한 색상을 활용해 플레이어의 분위기를 바꾸거나, 직접 색상을 조정해 나만의 화면을 만들 수도 있습니다.` },
+
     { type: "title", text: "Your audio stays in your browser." },
     { type: "text", html: `로컬 음악 파일의 소리 분석은 브라우저 내부에서 이루어집니다.<br><br><strong>선택한 오디오 파일을 33RPM 서버에 업로드하지 않고</strong> 브라우저에서 직접 분석하기 때문에 별도의 파일 업로드 과정 없이 음악을 시각화할 수 있습니다.` },
+
     { type: "quote", text: "DON'T JUST LISTEN. SEE THE RHYTHM.", author: "33RPM" },
     { type: "divider" },
+
     { type: "title", text: "Still in development." },
     { type: "text", html: `현재 33RPM은 개발 중인 프로젝트입니다.<br><br>음악 분석과 시각화, 가사 및 외부 플레이어 연동 등 다양한 기능을 계속 개선하고 있습니다.` },
+
     { type: "tags", items: ["Music Player", "Audio Visualization", "Motion Graphics", "Web Audio", "Lyrics", "Voxel", "LP Player", "Playlist"] },
     { type: "big", text: "FEEL EVERY<br>BEAT." },
     { type: "links", items: [
@@ -561,7 +578,6 @@ const PROJECTS = [
     ]}
   ]
 },
-
 {
   id: "online-launchpad", title: "Online Launchpad", subtitle: "Make beats, right in your browser.", year: "IN DEVELOPMENT", icon: "fa-solid fa-drum", color: "#ff6b35", link: "#",
   content: [
