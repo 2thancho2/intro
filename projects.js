@@ -1,5 +1,178 @@
 const PROJECTS = [
 {
+  id: "SmartFence",
+  title: "SmartFence",
+  subtitle: "Safety meets accessibility.",
+  year: "2024.10.30",
+  color: "#ff7834",
+  link: "https://m.blog.naver.com/studing_arduino/223640104482",
+
+  content: [
+    { type: "big", text: "SMART<br>FENCE." },
+
+    { type: "stats", items: [
+      { label: "TYPE", value: "R&D PROJECT" },
+      { label: "STATUS", value: "PROTOTYPE" },
+      { label: "AWARD", value: "장려상" }
+    ] },
+
+    { type: "title", text: "SmartFence" },
+
+    { type: "text", html: `<strong>스마트펜스(SmartFence)</strong>는 보행자 보호와 차량 접근성의 양립을 목표로 개발한 속도 감지 연동형 승강식 방호 시스템입니다.<br><br>평상시에는 경계석 내부에 수납되어 있다가 위험 상황에서 자동으로 상승하는 <strong>조건부 방호 시스템</strong>을 제안하고, 아두이노 기반의 프로토타입으로 핵심 동작을 구현했습니다.` },
+
+    { type: "marquee", text: "SMART FENCE — DETECT — RESPOND — PROTECT —" },
+
+    { type: "title", text: "01 / The Problem" },
+
+    { type: "text", html: `기존 고정식 방호 펜스는 차량의 인도 침범을 방지하기 위해 설치되지만, 공사차량, 택배차량, 소방차 및 구급차 등 필요한 차량의 접근까지 제한할 수 있습니다.` },
+
+    { type: "columns",
+      left: `<h3>Safety.</h3>보행자를 보호하기 위한 물리적 차단.<br><br><strong>그러나 차량 접근성이 제한됩니다.</strong>`,
+      right: `<h3>Accessibility.</h3>필요한 차량이 접근할 수 있는 개방된 구조.<br><br><strong>그러나 보행자 보호가 어려워질 수 있습니다.</strong>`
+    },
+
+    { type: "quote", text: "안전과 접근성, 반드시 하나를 포기해야 할까?" },
+
+    { type: "divider" },
+
+    { type: "title", text: "02 / The Solution" },
+
+    { type: "big", text: "OPEN.<br>WHEN SAFE." },
+
+    { type: "text", html: `평상시에는 펜스를 경계석 내부에 수납하여 필요한 차량의 접근을 허용하고, 위험 속도의 차량이 감지되면 펜스를 상승시키는 방식을 설계했습니다.<br><br><strong>항상 차단하는 구조에서 상황에 따라 대응하는 구조로.</strong>` },
+
+    { type: "number", value: "3", label: "CORE SYSTEM COMPONENTS" },
+
+    { type: "text", html: `<strong>01 / DETECTION — 감지부</strong><br>기존 도로시설물에 설치된 속도 센서를 통해 접근 차량의 속도를 측정합니다.<br><br>
+    <strong>02 / CONTROL — 제어부</strong><br>측정된 속도를 설정된 임계값과 비교하여 펜스의 승강 여부를 판단합니다.<br><br>
+    <strong>03 / ACTUATION — 구동부</strong><br>제어부의 명령에 따라 경계석 내부에 수납된 펜스를 상승시키거나 하강시킵니다.` },
+
+    { type: "marquee", text: "DETECTION → CONTROL → ACTUATION —" },
+
+    { type: "divider" },
+
+    { type: "title", text: "03 / Operation Modes" },
+
+    { type: "number", value: "3", label: "OPERATION MODES" },
+
+    { type: "title", text: "AUTO MODE" },
+
+    { type: "text", html: `접근 차량의 속도가 설정된 임계값을 초과하면 펜스가 자동으로 상승하도록 설계한 모드입니다.<br><br><strong>적용 대상:</strong> 일반 도로, 어린이보호구역, 공사 및 이사 구간.` },
+
+    { type: "title", text: "ALWAYS-UP MODE" },
+
+    { type: "text", html: `평상시 펜스의 상승 상태를 유지하고 필요한 경우에만 하강시키는 모드입니다.<br><br>등하교 시간 등 특정 시간대에 방호를 강화하는 방식으로 활용할 수 있습니다.` },
+
+    { type: "title", text: "TRANSPARENT PANEL MODE" },
+
+    { type: "text", html: `투명 패널을 스크린도어와 유사한 형태로 구성하는 확장 방식입니다.<br><br>차량의 인도 침범뿐만 아니라 보행자의 도로 이탈 위험까지 줄이는 것을 목표로 합니다.<br><br><strong>적용 대상:</strong> 버스정류장 등 보행자 밀집 지역.` },
+
+    { type: "divider" },
+
+    { type: "title", text: "04 / Engineering & Research" },
+
+    { type: "text", html: `자동 모드가 유효하게 작동하기 위해서는 차량이 펜스에 도달하기 전에 펜스의 상승이 완료되어야 합니다.<br><br>이를 바탕으로 센서 배치 거리, 차량 속도, 시스템 응답 시간 사이의 관계를 분석했습니다.` },
+
+    { type: "quote", text: "d / v ≥ t<sub>s</sub> + t<sub>c</sub> + t<sub>r</sub> + t<sub>m</sub>" },
+
+    { type: "quote", text: "d ≥ v × (t<sub>s</sub> + t<sub>c</sub> + t<sub>r</sub> + t<sub>m</sub>)" },
+
+    { type: "columns",
+      left: `<strong>d</strong> — 센서와 펜스 사이의 거리<br><br>
+      <strong>v</strong> — 차량의 접근 속도<br><br>
+      <strong>t<sub>s</sub></strong> — 센서 측정 및 판정 시간`,
+      right: `<strong>t<sub>c</sub></strong> — 제어 처리 및 통신 지연<br><br>
+      <strong>t<sub>r</sub></strong> — 펜스 상승 완료 시간<br><br>
+      <strong>t<sub>m</sub></strong> — 안전 여유 시간`
+    },
+
+    { type: "title", text: "Theoretical Analysis" },
+
+    { type: "stats", items: [
+      { label: "VEHICLE SPEED", value: "60km/h" },
+      { label: "ASSUMED TIME", value: "1.5s" },
+      { label: "MIN. DISTANCE", value: "25m" }
+    ] },
+
+    { type: "text", html: `차량 속도를 60km/h, 안전 여유를 포함한 전체 소요 시간을 1.5초로 가정하면 약 25m의 최소 감지 거리가 필요하다는 이론적 결과를 얻을 수 있습니다.<br><br><strong>위 수치는 실제 측정 결과가 아닌 일정한 차량 속도를 가정한 예시 계산이며, 실제 방호 성능을 보장하지 않습니다.</strong>` },
+
+    { type: "title", text: "Safety by Design." },
+
+    { type: "columns",
+      left: `<strong>FAIL-SAFE</strong><br>센서 이상, 통신 단절 및 정전 상황에 대한 안전 설계 검토.<br><br>
+      <strong>ANTI-PINCH</strong><br>펜스 승강 과정에서 발생할 수 있는 끼임 사고 방지 방안.`,
+      right: `<strong>EMERGENCY ACCESS</strong><br>긴급차량의 접근을 위한 예외 제어 기능 연구.<br><br>
+      <strong>SIGNAL FILTERING</strong><br>센서 노이즈 및 오작동을 줄이기 위한 필터링 방안.`
+    },
+
+    { type: "divider" },
+
+    { type: "title", text: "05 / Prototype" },
+
+    { type: "big", text: "FROM IDEA<br>TO REALITY." },
+
+    { type: "text", html: `<strong>Arduino UNO</strong>를 기반으로 속도 감지, 임계값 판정, 승강 구동의 핵심 로직을 소형 모형으로 구현했습니다.<br><br>단순한 아이디어 제안을 넘어 실제로 작동하는 프로토타입을 제작하고 대회에서 시연했습니다.` },
+
+    { type: "quote", text: "DETECT → DECIDE → ACTUATE" },
+
+    { type: "text", html: `프로토타입을 통해 핵심 동작 흐름의 구현 가능성을 확인했습니다.<br><br>다만 실제 차량의 충돌 하중 및 도로 환경에서의 정량적 방호 성능은 검증되지 않았으며, 후속 연구가 필요합니다.` },
+
+    { type: "divider" },
+
+    { type: "title", text: "06 / Achievement" },
+
+    { type: "big", text: "2024<br>AWARDED." },
+
+    { type: "stats", items: [
+      { label: "YEAR", value: "2024" },
+      { label: "TEAM", value: "FBW" },
+      { label: "AWARD", value: "장려상" }
+    ] },
+
+    { type: "text", html: `<strong>2024 경기과학진흥원 SW 경기미래채움 글로컬 챌린지</strong><br><br>FBW 개인 팀으로 참가하여 스마트펜스의 연구 배경, 시스템 설계 및 프로토타입을 발표하고 시연했으며, 장려상을 수상했습니다.` },
+
+    { type: "divider" },
+
+    { type: "title", text: "07 / Beyond the Prototype" },
+
+    { type: "text", html: `스마트펜스는 실제 도시 안전 인프라로 발전할 가능성을 탐구하는 프로젝트입니다.<br><br>
+    <strong>01.</strong> 실제 환경에서의 응답 시간 및 상승 시간 검증<br><br>
+    <strong>02.</strong> 충돌 하중에 대한 구조 해석 및 시험<br><br>
+    <strong>03.</strong> 센서 이중화 및 오작동 억제 알고리즘 검증<br><br>
+    <strong>04.</strong> 긴급차량 연동 기능 개발<br><br>
+    <strong>05.</strong> 설치 및 유지보수 비용 분석` },
+
+    { type: "divider" },
+
+    { type: "title", text: "Research Paper" },
+
+    { type: "text", html: `<strong>속도 연동형 승강식 방호 펜스 '스마트펜스'의 제안: 보행자 보호와 차량 접근성의 양립</strong><br><br>
+    <em>A Speed-Triggered Retractable Barrier System for Pedestrian Protection with Preserved Vehicle Access</em><br><br>
+    최이든 / 치동중학교 / 2024.10.30` },
+
+    { type: "tags", items: [
+      "Arduino UNO",
+      "Embedded Systems",
+      "Sensor Technology",
+      "Automation",
+      "Engineering",
+      "Prototyping",
+      "Research",
+      "Smart City"
+    ] },
+
+    { type: "marquee", text: "ENGINEERING — INNOVATION — SAFETY — ACCESSIBILITY —" },
+
+    { type: "big", text: "SAFETY<br>WITHOUT<br>BARRIERS." },
+
+    { type: "button",
+      text: "READ ORIGINAL RESEARCH / 원본 보러가기",
+      url: "https://m.blog.naver.com/studing_arduino/223640104482",
+      newTab: true
+    }
+  ]
+},
+{
   id: "WelcometoPY", title: "WelcometoPY", subtitle: "Welcome to PY.", year: "Since 2025.03.21", color: "#ffd334", link: "https://welcometopy.netlify.app",
   content: [
     { type: "big", text: "WELCOME<br>TO PY." },
